@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="WorkBuddy 积分助手">
+  <rect width="128" height="128" rx="28" fill="#F5A623"/>
+  <circle cx="64" cy="64" r="40" fill="#FFD46B" stroke="#E08A00" stroke-width="4"/>
+  <circle cx="64" cy="64" r="31" fill="none" stroke="#E08A00" stroke-width="2" opacity="0.5"/>
+  <path d="M64 44 L64 84 M76 53 C76 48 70 45 64 45 C57 45 52 49 52 55 C52 61 57 64 64 66 C71 68 76 71 76 77 C76 83 71 87 64 87 C57 87 52 83 52 78" fill="none" stroke="#B36500" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M92 40 L104 28 M98 28 L104 28 L104 34" fill="none" stroke="#7A4A00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

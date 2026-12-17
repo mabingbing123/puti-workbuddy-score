@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "puti-workbuddy-score",
+  "version": "1.0.0",
+  "description": "WorkBuddy 积分全自动助手：签到、连登兑换、派猫猫旅行，并在启动或切换账号时自动领取。",
+  "author": {
+    "name": "菩提墨"
+  },
+  "license": "MIT-0",
+  "keywords": ["workbuddy", "积分", "签到", "自动", "连登", "猫猫旅行"],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "菩提WorkBuddy积分助手",
+          "en": "Puti WorkBuddy Score"
+        },
+        "description": {
+          "zh": "一句话配置：每日自动签到、连登 7/14/28 天兑换、派猫猫旅行；WorkBuddy 启动或切换账号时自动领积分。只读本机登录态，无需填任何密钥。",
+          "en": "One sentence to set up: daily check-in, 7/14/28-day streak redemption, buddy travel, and auto-claim on WorkBuddy launch or account switch. Reads local login state only; no keys needed."
+        }
+      }
+    }
+  }
+}
